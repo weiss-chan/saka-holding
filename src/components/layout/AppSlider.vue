@@ -25,7 +25,7 @@
           <div class="app-slider__controls">
             <div class="app-slider__pagination">
               <button
-                v-for="(slide, index) in slides"
+                v-for="(_, index) in slides"
                 :key="index"
                 class="app-slider__dot"
                 :class="{ 'app-slider__dot--active': currentSlide === index }"

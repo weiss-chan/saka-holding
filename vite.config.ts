@@ -5,6 +5,7 @@ import path from 'path'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [vue()],
+  base: '/saka-holding/', // <--- ЭТА СТРОЧКА ДОБАВЛЯЕТСЯ!
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src')
