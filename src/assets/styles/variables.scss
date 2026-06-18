@@ -1,0 +1,60 @@
+:root {
+  --font-family: 'Montserrat', sans-serif;
+  
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semi-bold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extra-bold: 800;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-md: 18px;
+  --font-size-lg: 20px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 26px;
+  --font-size-3xl: 40px;
+  --font-size-4xl: 48px;
+
+  --padding-xs: 6px;
+  --padding-s: 10px;
+  --padding-m: 14px;
+  --padding-l: 18px;
+
+  --margin-xs: 6px;
+  --margin-s: 10px;
+  --margin-m: 14px;
+  --margin-l: 18px;
+
+  --border-radius-xs: 6px;
+
+  --bg-color: #fff;
+  --color-primary: #35495e;
+  --color-secondary: #19242F;
+  --color-text: #fff;
+  --color-shadow: rgba(0, 0, 0, 0.08);
+  --color-decoration: #DBC08D;
+
+
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+}
+
+:root.dark-theme {
+  --bg-color: #27303a;
+  --color-primary: #9dafc4;
+  --color-secondary: #19242F;
+  --color-text: #ffffff;
+  --color-shadow: rgba(0, 0, 0, 0.08);
+  --color-decoration: #31436c;
+}
+
+$breakpoints: (
+  'mobile': 360px,
+  'tablet': 698px,
+  'desktop': 1400px,
+  'wide': 1440px
+);
